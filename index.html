@@ -41,12 +41,19 @@
               flow: {
                 '0%': { 'stroke-dashoffset': '2000' },
                 '100%': { 'stroke-dashoffset': '0' },
+              },
+              blob: {
+                '0%': { transform: 'translate(0px, 0px) scale(1)' },
+                '33%': { transform: 'translate(30px, -50px) scale(1.1)' },
+                '66%': { transform: 'translate(-20px, 20px) scale(0.9)' },
+                '100%': { transform: 'translate(0px, 0px) scale(1)' },
               }
             },
             animation: {
               'fade-in-up': 'fadeInUp 1s ease-out forwards',
               'draw': 'draw 2s ease-out forwards',
               'flow': 'flow 30s linear infinite',
+              'blob': 'blob 15s infinite ease-in-out',
             }
           },
         },
